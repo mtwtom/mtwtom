@@ -33,3 +33,11 @@ Here are some ideas to get you started:
     <img src="https://skillicons.dev/icons?i=rust,go,nix" />
   </a>
 </p>
+
+## 📝 Latest Zenn Articles
+
+<!-- ZENN-POST-LIST:START -->
+- [サンタクロースを機能安全で守る ― 子供の夢のリスクアセスメント](https://zenn.dev/kndtolilly/articles/mtwtom-functional-safety-santa-claus-system)
+<!-- ZENN-POST-LIST:END -->
+
+➡️ [More articles on Zenn](https://zenn.dev/kndtolilly)
