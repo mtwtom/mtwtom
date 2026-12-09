@@ -37,11 +37,11 @@ Here are some ideas to get you started:
 ## 📝 Latest Zenn Articles
 
 <!-- ZENN-POST-LIST:START -->
+- [Vimの言語学 ── Vimは英語の語順で話す](https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics)
+- [UARTの1バイト送信を、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-uart-beginner-step-by-step)
 - [I2Cの読み出しとレジスタ読み出しを、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-read-beginner-step-by-step)
 - [I2Cの書き込みを、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-beginner-step-by-step)
 - [SPIの1バイト転送を、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-spi-beginner-step-by-step)
-- [車載・組み込みの通信まとめ：UART・I2C・SPIからCAN・LIN・Ethernetまで](https://zenn.dev/kndtolilly/articles/mtwtom-embedded-communication-overview)
-- [サンタクロースを機能安全で守る ― 子供たちの夢のリスクアセスメント](https://zenn.dev/kndtolilly/articles/mtwtom-functional-safety-santa-claus-system)
 <!-- ZENN-POST-LIST:END -->
 
 ➡️ [More articles on Zenn](https://zenn.dev/kndtolilly)
