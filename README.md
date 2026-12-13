@@ -37,6 +37,12 @@ I can take a feature from specification to verified hardware on my own.
   </a>
 </p>
 
+## 🏁 Off the Clock
+
+- 🏎️ Driving a Porsche 987 Cayman — and running FMEA on its IMS bearing, just in case.
+- 🥃 Islay malt, fountain pens, and watches with honest engineering (Reverso is the north star).
+- ⌨️ Writing about Vim as if it were a language. Because it is.
+
 ## 📝 Latest Zenn Articles
 
 <!-- ZENN-POST-LIST:START -->
