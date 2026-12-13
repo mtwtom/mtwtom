@@ -18,6 +18,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 🧭 Principles
+
+*A reminder to myself: the basics I return to whenever I'm unsure.*
+
+1. Keep a Single Source of Truth (SSOT).
+2. Solve problems with systems, not willpower.
+3. Assume things will fail, and design so that failures are visible and safe.
+4. Write simply and clearly enough for anyone, including your future self, to follow.
+
 ## 🗂 I have previously worked on …
 
 <p align="center">
@@ -33,15 +42,6 @@ Here are some ideas to get you started:
     <img src="https://skillicons.dev/icons?i=rust,go,nix" />
   </a>
 </p>
-
-## 🧭 Principles
-
-*A reminder to myself: the basics I return to whenever I'm unsure.*
-
-1. Keep a Single Source of Truth (SSOT) so that every piece of information has exactly one master.
-2. Solve problems with systems, not willpower.
-3. Assume things will fail, and design so that failures are visible and safe.
-4. Write simply and clearly enough for anyone, including your past self, to follow.
 
 ## 📝 Latest Zenn Articles
 
