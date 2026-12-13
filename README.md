@@ -1,10 +1,17 @@
-## Hi there 👋
+## ⚙️ From Requirements to the Oscilloscope
 
 I'm an embedded systems engineer focused on automotive AD/ADAS software.
-I've worked across the full waterfall development lifecycle — from requirements definition to system integration and verification.
-I enjoy translating complex system requirements into scalable system and software architectures, aligned with Automotive SPICE (SYS.1~3, SWE.1, SWE.2).
 My background includes control algorithm development, Model-Based Development (MBD), and real-time embedded implementation for automotive actuator systems.
-I’m particularly interested in building reliable, safety-critical systems that bridge control theory and real-world vehicle platforms.
+I'm particularly interested in building reliable, safety-critical systems that bridge control theory and real-world vehicle platforms.
+
+## 💪 Strengths
+
+I can take a feature from specification to verified hardware on my own.
+
+- **Requirements and architecture (upstream design)**: I turn what the vehicle needs into clear system and software requirements, then break them down into system and software architecture (Automotive SPICE SYS.1–3, SWE.1–2).
+- **Design and implementation**: I design and implement real-time embedded software in C and with MBD.
+- **Debugging and verification**: I test on real hardware and use an oscilloscope to check signals and timing and find the root cause of a problem.
+
 ## 🧭 Principles
 
 *A reminder to myself: the basics I return to whenever I'm unsure.*
