@@ -34,6 +34,15 @@ Here are some ideas to get you started:
   </a>
 </p>
 
+## 🧭 Principles
+
+*A reminder to myself: the basics I return to whenever I'm unsure.*
+
+1. Keep a Single Source of Truth (SSOT) so that every piece of information has exactly one master.
+2. Solve problems with systems, not willpower.
+3. Assume things will fail, and design so that failures are visible and safe.
+4. Write simply and clearly enough for anyone, including your past self, to follow.
+
 ## 📝 Latest Zenn Articles
 
 <!-- ZENN-POST-LIST:START -->
