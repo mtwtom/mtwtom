@@ -37,11 +37,11 @@ Here are some ideas to get you started:
 ## 📝 Latest Zenn Articles
 
 <!-- ZENN-POST-LIST:START -->
-- [CANの1フレームとアービトレーションを、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-can-beginner-step-by-step)
-- [Vimの言語学 ── Vimは英語の語順で話す](https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics)
-- [UARTの1バイト送信を、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-uart-beginner-step-by-step)
-- [I2Cの読み出しとレジスタ読み出しを、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-read-beginner-step-by-step)
-- [I2Cの書き込みを、動くタイミングチャートで1ステップずつ理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-beginner-step-by-step)
+- [【図解】CAN入門：フレーム構造とアービトレーションを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-can-beginner-step-by-step)
+- [Vimの言語学 - Vimはエディタから言語へ](https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics)
+- [【図解】UART入門：1バイト送信の仕組みを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-uart-beginner-step-by-step)
+- [【図解】I2C入門②：読み出しとレジスタ読み出しを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-read-beginner-step-by-step)
+- [【図解】I2C入門①：書き込みの仕組みを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-beginner-step-by-step)
 <!-- ZENN-POST-LIST:END -->
 
 ➡️ [More articles on Zenn](https://zenn.dev/kndtolilly)
