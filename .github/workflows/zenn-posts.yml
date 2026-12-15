@@ -18,4 +18,4 @@ jobs:
           feed_list: "https://zenn.dev/kndtolilly/feed"
           comment_tag_name: "ZENN-POST-LIST"
           max_post_count: 5
-          commit_message: "Update latest Zenn articles"
+          commit_message: "docs: Zenn の最新記事一覧を更新"
