@@ -46,11 +46,11 @@ I can take a feature from specification to verified hardware on my own.
 ## 📝 Latest Zenn Articles
 
 <!-- ZENN-POST-LIST:START -->
+- [車載エンジニアがFTAで読み解くポルシェの故障：987ケイマン「キーが抜けない」編](https://zenn.dev/kndtolilly/articles/mtwtom-fta-porsche-987-key-stuck)
 - [【図解】CAN入門：フレーム構造とアービトレーションを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-can-beginner-step-by-step)
 - [Vimの言語学 - Vimはエディタから言語へ](https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics)
 - [【図解】UART入門：1バイト送信の仕組みを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-uart-beginner-step-by-step)
 - [【図解】I2C入門②：読み出しとレジスタ読み出しを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-read-beginner-step-by-step)
-- [【図解】I2C入門①：書き込みの仕組みを動くタイミングチャートで理解する](https://zenn.dev/kndtolilly/articles/mtwtom-i2c-beginner-step-by-step)
 <!-- ZENN-POST-LIST:END -->
 
 ➡️ [More articles on Zenn](https://zenn.dev/kndtolilly)
